@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+       let nome = prompt("Mande seu Nome!"); 
+       alert("O seu nome é: " + nome);
+    </script>
+
+    <h1>2.</h1>
+    <label>Valor 1</label>:
+    <input type="text" id="numero1" placeholder="Valor 1"><br>
+    <label>Valor 2</label>:
+    <input type="text" id="numero2" placeholder="Valor 2"><br>
+    <button onclick="Lervalor()"> Enviar </button>
+
+    <p id="soma"></p>
+    <p id="sub"></p>
+    <p id="multiplicação"></p>
+    <p id="divisão"></p>
+    
+    <script>
+        function Lervalor() {
+            var num1v = document.getElementById("numero1");
+            var num1 = num1v.value;
+            var num2v = document.getElementById("numero2");
+            var num2 = num2v.value;
+
+            var soma = "Soma: " + (parseInt(num1) + parseInt(num2));
+            var sub = num1-num2;
+            var sub1 = "Subtração: " + sub;
+            var multiplicação = "Multiplicação: " + parseInt(num1)*parseInt(num2);
+            var divisão = "Divisão: " + parseInt(num1)/parseInt(num2);
+
+            document.getElementById("soma").innerText = soma;
+            document.getElementById("sub").innerText = sub1;
+            document.getElementById("multiplicação").innerText = multiplicação;
+            document.getElementById("divisão").innerText = divisão;
+
+        }
+    </script>
+
+    <br><br>
+    <h1>3.</h1>
+    <label>Valor 1</label>:
+    <input type="text" id="numip" placeholder="Valor 1"><br>
+    <button onclick="Lervalor3()"> Enviar </button>
+
+    <p id="aviso"></p>
+    <script>
+        function Lervalor3() {
+            var numip1 = document.getElementById("numip");
+            var numip = numip1.value;
+            var numipdiv = numip % 2;
+
+            if (numipdiv == 0) {
+                document.getElementById("aviso").innerText = "Esse número é Par";
+            } else {
+                 document.getElementById("aviso").innerText = "Esse número é Impar";
+            }
+
+
+        }
+    </script>
+
+
+    <br><br>
+    <h1>4.</h1>
+    <label>Valor 1</label>:
+    <input type="text" id="nm1" placeholder="Valor 1"><br>
+    <label>Valor 2</label>:
+    <input type="text" id="nm2" placeholder="Valor 2"><br>
+    <label>Valor 3</label>:
+    <input type="text" id="nm3" placeholder="Valor 3"><br>
+    <button onclick="Lervalor()"> Enviar </button>
+
+    <p id="soma"></p>
+    <script>
+        function Lervalor() {
+            var nm1 = document.getElementById("nm1");
+            var nm1m = nm1.value;
+            var nm2 = document.getElementById("nm2");
+            var nm2m = nm2.value;
+            var nm3 = document.getElementById("nm3");
+            var nm3m = nm3.value;
+            
+            if(nm3m>nm2m && nm3m>nm1m) {
+                document.getElementById("soma").innerText = nm3m;
+            } else if (nm2m>nm3m && nm2m>nm1m) {
+                 document.getElementById("soma").innerText = nm2m;
+            } else if (nm1m>nm2m && nm1m>3) {
+                document.getElementById("soma").innerText = 2;
+            }
+
+        }
+    </script>
+
+
+<br><br>
+    <h1>5.</h1>
+    <label>Nota 1</label>:
+    <input type="text" id="nota1" placeholder="Valor 1"><br>
+    <label>Nota 2</label>:
+    <input type="text" id="nota2" placeholder="Valor 2"><br>
+    <label>Nota 3</label>:
+    <input type="text" id="nota3" placeholder="Valor 3"><br>
+    <button onclick="Lervalor5()"> Enviar </button>
+
+    <p id="resultado"></p>
+    <script>
+        function Lervalor5() {
+            var nota1input = document.getElementById("nota1");
+            var nota1 = nota1input.value;
+            var nota2input = document.getElementById("nota2");
+            var nota2 = nota2input.value;
+            var nota3input = document.getElementById("nota3");
+            var nota3 = nota3input.value;
+            
+            media = (parseInt(nota1) + parseInt(nota2) + parseInt(nota3))/3
+
+            if (media>6) {
+                document.getElementById("resultado").innerText = "Aprovado"
+            } else {
+                document.getElementById("resultado").innerText = "Reprovado"
+            }
+
+        }
+    </script>
+
+
+    <br><br>
+    <h1>6.</h1>
+    <label>Nota 1</label>:
+    <input type="text" id="numerotabuada" placeholder="Valor 1"><br>
+    <button onclick="Lervalor6()"> Enviar </button>
+
+    <p id="texto"></p>
+    <script>
+        function Lervalor6() {
+            var numerotabuadainput = document.getElementById("numerotabuada");
+            var numerotabuada = numerotabuadainput.value;
+            texto = "";
+
+            for(i=0; i<=10; i++) {
+                multi = numerotabuada * i;
+                texto += numerotabuada + "x" + i + "=" + multi + "\n";
+            }
+
+            document.getElementById("texto").innerText = texto;
+            
+        }
+    </script>
+
+    <br><br>
+    <h1>7.</h1>
+    <label>Número:</label>:
+    <input type="text" id="fat" placeholder="Valor 1"><br>
+    <button onclick="Lervalor7()"> Enviar </button>
+
+    <p id="texto"></p>
+    <script>
+        function Lervalor7() {
+            var fatinput = document.getElementById("fat");
+            var fat = fatinput.value;
+            result = 1; //alterei de 0 para 1
+            for(i=1; i<=fat; i++) {
+                //multi = i-1 * i;
+                //console.log(multi);
+                result *= i; //alterei de + para *
+            }
+
+            console.log("7: " + result);
+            
+        }
+    </script>
+
+    <br><br>
+    <h1>8.</h1>
+    <label>Número:</label>
+    <input type="text" id="primo" placeholder="Valor 1"><br>
+    <button onclick="Lervalor8()"> Enviar </button>
+
+    <p id="resultadoprimo"></p>
+    <script>
+        function Lervalor8() {
+            var primoinput = document.getElementById("primo");
+            var primo = primoinput.value;
+            cont1 = 0;
+            for (let i = 1; i <= primo; i++) {
+            if (primo % i === 0) {
+                cont1++;
+            }
+            }
+
+            if(cont1>2) {
+                 document.getElementById("resultadoprimo").innerText = "Esse número não é Primo!";
+            } else {
+                document.getElementById("resultadoprimo").innerText = "Esse número é Primo!";
+            }
+            
+        }
+    </script>
+
+    <br><br>
+    <h1>9.</h1>
+    <label>Temperatura:</label>
+    <input type="text" id="temp">
+    <select id="tipo" name="tipo">
+        <option value="F">Fahrenheit</option>
+        <option value="C">Celcius</option>
+  </select><br>
+    <button onclick="Lervalor9()"> Enviar </button>
+
+    <p id="resultadotemp"></p>
+    <script>
+        function Lervalor9() {
+            var tipoinput = document.getElementById("tipo");
+            var tipo = tipoinput.value;
+
+
+            if (tipo == "F") {
+                var tempinput = document.getElementById("temp");
+                var temp = tempinput.value;
+                temperaturac = ((parseInt(temp)-32)/1.8);
+                document.getElementById("resultadotemp").innerText = "Sua temperatura em Graus Celcius é : " + temperaturac + "°C";
+            } else if (tipo === "C")  {
+                var tempinput = document.getElementById("temp");    
+                var temp = tempinput.value;
+                console.log(temp);
+                temperaturaf = (temp*1.8)+32;
+                console.log(temp);
+                document.getElementById("resultadotemp").innerText = "Sua temperatura em Graus Fahrenheit é : " + temperaturaf + "°F";
+                console.log(temperaturaf);
+            }
+        }
+    </script>
+
+    <br><br>
+    <h1>10.</h1>
+    <i>No console</i>
+    <script>
+        const array = [1, 2, 3, 4];
+        let somaarray = 0;
+        for (let i = 0; i < array.length; i++) {
+         somaarray += array[i];
+        }
+        console.log("10:" + somaarray);
+    </script>
+
+    <br><br>
+    <h1>11.</h1>
+    <i>No console</i>
+    <script>
+        const numeros = [10, 5, 8, 20, 3];
+
+        const maior = Math.max(...numeros);
+        const menor = Math.min(...numeros);
+
+
+        let soma = 0;
+        for (let i = 0; i < numeros.length; i++) {
+        soma += numeros[i];
+        }
+        const media = soma / numeros.length;
+
+        console.log("11: Maior:" + maior + "  Menor:" + menor + "  Média:" + media);
+    </script>
+
+    <br><br>
+    <h1>12.</h1>
+    <i>No console</i>
+    <script>
+        const array3 = [1, 2, 3, 4];
+        const semDuplicados = [...new Set(array3)];
+        console.log("12:" + semDuplicados); 
+    </script>
+
+    <br><br>
+    <h1>13.</h1>
+    <i>No console</i>
+    <script>
+        const pessoas2 = [
+            { nome: "William", idade: 17 },
+            { nome: "Rafael", idade: 18 },
+            { nome: "Humberto", idade: 19 }
+        ];
+        pessoas2.sort((a, b) => a.idade - b.idade);
+        console.log("13:", pessoas2);
+    </script>
+
+    <br><br>
+    <h1>14.</h1>
+    <i>No console</i>
+    <script>
+        const precos = [100, 250, 40, 15.90];
+        const precosComDesconto = [];
+
+        for (let i = 0; i < precos.length; i++) {
+        const precoComDesconto = precos[i] * 0.9;
+        precosComDesconto.push(precoComDesconto);
+        }
+
+        console.log("14:" + precosComDesconto); 
+    </script>
+
+    <br><br>
+    <h1>15.</h1>
+    <i>No console</i>
+    <script>
+        const produtos = [
+        { nome: "Arroz", preco: 20 },
+        { nome: "Açucar", preco: 30 },
+        { nome: "Carne", preco: 40 }
+        ];
+
+        const produto = produtos[1];
+
+        console.log("15:", produto);
+    </script>
+
+    <br><br>
+    <h1>16.</h1>
+    <i>No console</i>
+    <script>
+        const frase = "Meu nome é William";
+
+        const palavras = frase.split(" ");
+        const quantidade = palavras.length;
+
+        console.log("16:" + quantidade);
+    </script>
+
+    <br><br>
+    <h1>17.</h1>
+    <input type="text" id="meuInput">
+        <button onclick="atualizarTexto()">Enviar</button>
+
+        <p id="texto4"></p>
+
+        <script>
+        function atualizarTexto() {
+        const valor = document.getElementById("meuInput").value;
+        document.getElementById("texto4").textContent = valor;
+        }
+    </script>
+
+    <br><br>
+    <h1>18.</h1>
+    <p id="contador">0</p>
+
+    <button onclick="incrementar()">+</button>
+    <button onclick="decrementar()">-</button>
+    <button onclick="zerar()">Zerar</button>
+
+    <script>
+    let valor = 0;
+    const contador = document.getElementById("contador");
+
+    function atualizarDisplay() {
+    contador.textContent = valor;
+    }
+
+    function incrementar() {
+    valor++;
+    atualizarDisplay();
+    }
+
+    function decrementar() {
+    valor--;
+    atualizarDisplay();
+    }
+
+    function zerar() {
+    valor = 0;
+    atualizarDisplay();
+    }
+    </script>
+
+
+
+</body>
+</html>
